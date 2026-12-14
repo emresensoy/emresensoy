@@ -19,12 +19,12 @@ I'm an engineer and product developer based in Türkiye, building trusted system
 
 | Project | Focus |
 | --- | --- |
-| [SteBriTra](https://github.com/emresensoy/SteBriTra) | Stellar-based trade and escrow infrastructure |
-| [EgeKey MCP Gateway](https://github.com/emresensoy/egekey-mcp-gateway) | Secure authorization for AI agents |
-| [EgeKey T3N](https://github.com/emresensoy/egekey-t3n) | Agent authorization |
-| [EgeKey Gno Realm](https://github.com/emresensoy/egekey-gno-realm) | Blockchain security and authorization |
-| [EgeCobot](https://github.com/emresensoy/egecobot) | Robotics and industrial automation |
-| [SOEM4Arduino](https://github.com/emresensoy/SOEM4Arduino) | Embedded EtherCAT communication |
+| [SteBriTra](https://github.com/emresensoy/SteBriTra) | Hardware-signed autonomous IoT payments and escrow on Stellar |
+| [EgeKey MCP Gateway](https://github.com/emresensoy/egekey-mcp-gateway) | Self-hosted MCP gateway with scoped agent delegation |
+| [EgeKey T3N](https://github.com/emresensoy/egekey-t3n) | SE050-backed Ethereum signing for Terminal 3 |
+| [EgeKey Gno Realm](https://github.com/emresensoy/egekey-gno-realm) | ESP32-S3 hardware wallet and on-chain identity registry for Gno.land |
+| [STL to STEP](https://github.com/emresensoy/stl-to-step) | Dependency-free, browser-based CAD mesh conversion |
+| [SOEM4Arduino](https://github.com/emresensoy/SOEM4Arduino) | Experimental Arduino port of Simple Open EtherCAT Master |
 
 ## Technologies
 
