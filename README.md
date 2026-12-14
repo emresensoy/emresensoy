@@ -17,14 +17,20 @@ I'm an engineer and product developer based in Türkiye, building trusted system
 
 ## Featured projects
 
-| Project | Focus |
-| --- | --- |
-| [SteBriTra](https://github.com/emresensoy/SteBriTra) | Hardware-signed autonomous IoT payments and escrow on Stellar |
-| [EgeKey MCP Gateway](https://github.com/emresensoy/egekey-mcp-gateway) | Self-hosted MCP gateway with scoped agent delegation |
-| [EgeKey T3N](https://github.com/emresensoy/egekey-t3n) | SE050-backed Ethereum signing for Terminal 3 |
-| [EgeKey Gno Realm](https://github.com/emresensoy/egekey-gno-realm) | ESP32-S3 hardware wallet and on-chain identity registry for Gno.land |
-| [STL to STEP](https://github.com/emresensoy/stl-to-step) | Dependency-free, browser-based CAD mesh conversion |
-| [SOEM4Arduino](https://github.com/emresensoy/SOEM4Arduino) | Experimental Arduino port of Simple Open EtherCAT Master |
+| Project | Focus | CI |
+| --- | --- | --- |
+| [SteBriTra](https://github.com/emresensoy/SteBriTra) | Hardware-signed autonomous IoT payments and escrow on Stellar | [![CI](https://github.com/emresensoy/SteBriTra/actions/workflows/ci.yml/badge.svg)](https://github.com/emresensoy/SteBriTra/actions/workflows/ci.yml) |
+| [EgeKey MCP Gateway](https://github.com/emresensoy/egekey-mcp-gateway) | Self-hosted MCP gateway with scoped agent delegation | [![CI](https://github.com/emresensoy/egekey-mcp-gateway/actions/workflows/ci.yml/badge.svg)](https://github.com/emresensoy/egekey-mcp-gateway/actions/workflows/ci.yml) |
+| [EgeKey T3N](https://github.com/emresensoy/egekey-t3n) | SE050-backed Ethereum signing for Terminal 3 | [![CI](https://github.com/emresensoy/egekey-t3n/actions/workflows/ci.yml/badge.svg)](https://github.com/emresensoy/egekey-t3n/actions/workflows/ci.yml) |
+| [EgeKey Gno Realm](https://github.com/emresensoy/egekey-gno-realm) | ESP32-S3 hardware wallet and on-chain identity registry for Gno.land | [![CI](https://github.com/emresensoy/egekey-gno-realm/actions/workflows/ci.yml/badge.svg)](https://github.com/emresensoy/egekey-gno-realm/actions/workflows/ci.yml) |
+| [STL to STEP](https://github.com/emresensoy/stl-to-step) | Dependency-free, browser-based CAD mesh conversion | [![CI](https://github.com/emresensoy/stl-to-step/actions/workflows/ci.yml/badge.svg)](https://github.com/emresensoy/stl-to-step/actions/workflows/ci.yml) |
+| [SOEM4Arduino](https://github.com/emresensoy/SOEM4Arduino) | Experimental Arduino port of Simple Open EtherCAT Master | — |
+
+## Project demos
+
+- [SteBriTra — Stellar IoT payments](https://youtu.be/Q0Jwoadv26g)
+- [EgeKey Gno Realm — hardware wallet prototype](https://youtu.be/acN46iSnwKQ)
+- [STL to STEP — live browser tool](https://emresensoy.github.io/stl-to-step/)
 
 ## Technologies
 
